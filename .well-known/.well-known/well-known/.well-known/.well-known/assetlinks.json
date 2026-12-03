@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.herotk6013233_beep.twa",
+      "sha256_cert_fingerprints": ["FC:D7:FE:CC:37:7D:65:C6:B7:A1:97:40:DD:93:C1:15:C9:66:7E:A4:D7:85:55:1B:EF:8A:C8:4B:C7:BE:7F:98"]
+    }
+  }
+]
